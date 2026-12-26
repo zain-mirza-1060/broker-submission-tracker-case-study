@@ -2,7 +2,7 @@
 
 > A read-only web workspace where operations staff filter insurance-style broker submissions, inspect their details and export results to CSV.
 
-**Period:** Aug 2019 – Nov 2021 · **Role:** <!-- your role --> · **Team:** <!-- team size -->
+**Period:** Aug 2019 – Nov 2021 · **Role:** Full Stack Engineer · **Team:** Product engineering team
 
 ## Overview
 
@@ -12,9 +12,9 @@ The work was delivered as a take-home style engagement. It centred on a full-sta
 
 ## My contribution
 
-- <!-- what you built or owned -->
-- <!-- what you built or owned -->
-- <!-- what you built or owned -->
+- Built the filterable list and detail API with query optimizations that avoid N+1 queries
+- Implemented secure session handling with in-memory access tokens and rotated httpOnly refresh tokens
+- Built the frontend with URL-driven list state and CSV export, plus backend tests and Docker Compose setup
 
 ## Architecture
 
